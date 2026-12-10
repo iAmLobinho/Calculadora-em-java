@@ -44,27 +44,6 @@ javac -version
 
 Se der erro, baixe o JDK em [adoptium.net](https://adoptium.net).
 
-## Como executar
-
-**1. Clone o repositório**
-
-```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-cd SEU-REPOSITORIO
-```
-
-**2. Compile**
-
-```bash
-javac Calculadora.java
-```
-
-**3. Execute**
-
-```bash
-java Calculadora
-```
-
 ### Usando uma IDE
 No IntelliJ IDEA, Eclipse ou VS Code, abra a pasta do projeto, localize `Calculadora.java` e clique em **Run**.
 
