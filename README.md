@@ -98,24 +98,6 @@ Todo o projeto está em `Calculadora.java`, dividido em seções:
 | `esperandoSegundo` | Operador apertado, mas o segundo número ainda não foi digitado |
 | `graus` | `true` = DEG, `false` = RAD |
 
-## Como adicionar uma função nova
-
-Exemplo: adicionar a função **cosseno hiperbólico inverso** (`acosh`).
-
-1. **Crie o botão** em `montarBotoesCientificos()`:
-   ```java
-   criarBotao(painel, "acosh", "ACOSH", COR_CIENT);
-   ```
-   Se a grade estiver cheia, aumente o número de linhas no `GridLayout` (nas duas grades, para manter o alinhamento).
-
-2. **Adicione o cálculo** em `aplicarUnaria()`:
-   ```java
-   case "ACOSH":
-       if (x < 1) { mostrarErro("Entrada inválida"); return; }
-       r = Math.log(x + Math.sqrt(x * x - 1));
-       nome = "acosh";
-       break;
-   ```
 
 Não é preciso mexer em mais nada, porque qualquer comando desconhecido em `processar()` já é enviado para `aplicarUnaria()`.
 
@@ -134,15 +116,3 @@ Não é preciso mexer em mais nada, porque qualquer comando desconhecido em `pro
 - [ ] Histórico de contas em uma lista
 - [ ] Tema claro/escuro
 - [ ] Testes automatizados com JUnit
-
-## Contribuindo
-
-1. Faça um fork do projeto
-2. Crie uma branch: `git checkout -b minha-feature`
-3. Faça o commit: `git commit -m "Adiciona minha feature"`
-4. Envie para o GitHub: `git push origin minha-feature`
-5. Abra um Pull Request
-
-## Licença
-
-Distribuído sob a licença MIT. Veja o arquivo `LICENSE` para mais informações.
